@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.95.1] - 2026-12-13
+
+### Changed
+
+- Updated dependencies: `sqlalchemy` (>=2.0.57), `fastapi` (>=0.162.2), `pytest-asyncio` (>=1.4.1.post1), `ruff` (>=0.17.4), `vitest` (5.1.0), and Docker test base image (`python:3.15-slim`).
+
 ## [0.95.0] - 2026-10-30
 
 ### Added
